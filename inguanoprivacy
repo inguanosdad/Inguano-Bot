@@ -1,0 +1,68 @@
+1. Introduction
+This Privacy Policy explains how the Bot (“the Bot”) collects, uses, and stores information when you interact with it on Discord. By using the Bot, you agree to the practices described here.
+2. Information the Bot Collects
+The Bot may collect and temporarily store the following types of data:
+2.1 Discord‑Provided Data
+- User IDs
+- Server IDs
+- Channel IDs
+- Message IDs
+- Message content only when required for a feature (e.g., moderation logs, command processing)
+2.2 Server Configuration Data
+- Settings you configure for the Bot
+- Feature toggles
+- Role or permission mappings
+2.3 Automatically Collected Technical Data
+- Error logs
+- Command usage statistics
+- Timestamps
+This information is used solely to operate and improve the Bot.
+
+3. How the Data Is Used
+The Bot uses collected data for:
+- Responding to commands
+- Providing moderation or utility features
+- Maintaining server‑specific settings
+- Debugging and improving performance
+- Preventing abuse or misuse
+The Bot does not:
+- Sell data
+- Share data with third parties
+- Use data for advertising
+
+4. Data Storage & Retention
+- Data is stored only as long as necessary for the Bot to function.
+- Temporary data (like command context) may be deleted automatically after processing.
+- Persistent settings remain until changed or deleted by server administrators.
+- Error logs may be retained for debugging but do not contain personal messages unless required for diagnosing a specific issue.
+
+5. Data Removal Requests
+Users or server administrators may request:
+- Deletion of stored server settings
+- Removal of logged data
+- Removal of user‑specific data (if applicable)
+Requests can be made through the support server or by contacting the Bot owner.
+
+6. Third‑Party Services
+The Bot may interact with Discord’s API.
+All data handled by Discord is governed by Discord’s own Privacy Policy.
+The Bot does not integrate with external services unless explicitly stated.
+
+7. Children’s Privacy
+The Bot is intended for Discord users aged 13 or older, in accordance with Discord’s Terms of Service.
+The Bot does not knowingly collect data from children under 13.
+
+8. Security
+Reasonable measures are taken to protect stored data, including:
+- Limited access to logs and configuration files
+- Secure hosting environments
+- Regular maintenance and updates
+However, no system is perfectly secure, and the Bot owner cannot guarantee absolute protection.
+
+9. Changes to This Policy
+This Privacy Policy may be updated at any time. Continued use of the Bot after changes means you accept the updated policy.
+
+10. Contact
+For questions, concerns, or data removal requests, contact the Bot owner through the official support server or provided contact link.
+
+If you want, I can also format this in a more aesthetic GitHub Pages style — headings, navigation links, a footer, or even a matching homepage.
